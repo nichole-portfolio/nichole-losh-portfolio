@@ -3088,3 +3088,101 @@ body.modal-open {
     min-height: 245px;
   }
 }
+
+
+/* =========================================
+   GRAPHIC DESIGN PORTFOLIO
+   Tight, evenly spaced editorial grid
+========================================= */
+.graphics-gallery {
+  padding-block: 85px 105px;
+  background: var(--white);
+}
+.graphics-hero {
+  padding-bottom: 75px;
+}
+.graphics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+.graphics-tile {
+  min-width: 0;
+  margin: 0;
+}
+.graphics-tile img,
+.graphics-placeholder > div {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--sand);
+}
+.graphics-tile img {
+  transition: transform 0.45s ease, filter 0.45s ease;
+}
+.graphics-tile:hover img {
+  transform: scale(1.015);
+  filter: saturate(1.04);
+}
+.graphics-tile figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  color: var(--taupe);
+  font-size: 0.52rem;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+}
+.graphics-placeholder > div {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  color: var(--rose);
+  background: linear-gradient(145deg, var(--sand), var(--ivory));
+  border: 1px solid rgba(110, 94, 94, 0.12);
+}
+.graphics-placeholder > div > span {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  font-size: 0.65rem;
+  letter-spacing: 1.5px;
+}
+.graphics-placeholder strong {
+  font-family: var(--heading-font);
+  font-size: clamp(1.8rem, 3vw, 3rem);
+  font-weight: 400;
+  line-height: 0.95;
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .graphics-gallery {
+    padding-block: 60px 75px;
+  }
+  .graphics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+  .graphics-tile figcaption {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 0.43rem;
+  }
+}
+@media (max-width: 420px) {
+  .graphics-grid {
+    gap: 10px;
+  }
+  .graphics-tile figcaption {
+    font-size: 0.38rem;
+    letter-spacing: 0.8px;
+  }
+}
