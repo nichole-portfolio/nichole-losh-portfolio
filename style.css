@@ -2407,7 +2407,7 @@ body.modal-open {
 
 /* =========================================
    PHOTOGRAPHY PORTFOLIO
-   Editorial asymmetric collage
+   Refined, tightly spaced editorial grid
 ========================================= */
 
 .photography-page {
@@ -2486,7 +2486,7 @@ body.modal-open {
   align-items: end;
   justify-content: space-between;
   gap: 35px;
-  margin-bottom: 48px;
+  margin-bottom: 38px;
 }
 
 .photo-gallery-heading h2 {
@@ -2509,291 +2509,61 @@ body.modal-open {
   text-align: right;
 }
 
+/* A consistent grid gives the images a clean, gallery-like rhythm. */
 .photo-collage {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  grid-auto-rows: 42px;
-  gap: 32px 22px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
   align-items: start;
 }
 
 .photo-tile {
   min-width: 0;
-}
-
-.photo-tile--one {
-  grid-column: 1 / 6;
-  grid-row: span 9;
-}
-
-.photo-tile--two {
-  grid-column: 7 / 13;
-  grid-row: span 6;
-  margin-top: 55px;
-}
-
-.photo-tile--three {
-  grid-column: 7 / 10;
-  grid-row: span 6;
-}
-
-.photo-tile--four {
-  grid-column: 10 / 13;
-  grid-row: span 4;
-  margin-top: 45px;
-}
-
-.photo-tile--five {
-  grid-column: 1 / 5;
-  grid-row: span 6;
-  margin-top: 12px;
-}
-
-.photo-tile--six {
-  grid-column: 5 / 13;
-  grid-row: span 6;
-  margin-top: 70px;
-}
-
-.photo-tile--seven {
-  grid-column: 1 / 4;
-  grid-row: span 6;
-  margin-top: 30px;
-}
-
-.photo-tile--eight {
-  grid-column: 4 / 10;
-  grid-row: span 5;
-}
-
-.photo-tile--nine {
-  grid-column: 10 / 13;
-  grid-row: span 6;
-  margin-top: 65px;
+  margin: 0;
 }
 
 .photo-placeholder {
   position: relative;
   display: flex;
-  min-height: 100%;
+  width: 100%;
+  aspect-ratio: 4 / 5;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  isolation: isolate;
   background: var(--sand);
   color: var(--deep-taupe);
-  transition: transform 0.4s ease;
+  transition: filter 0.35s ease;
 }
 
 .photo-tile:hover .photo-placeholder {
-  transform: translateY(-5px);
+  filter: brightness(0.97);
 }
 
-.photo-placeholder::before,
-.photo-placeholder::after {
-  position: absolute;
-  z-index: -1;
-  content: "";
-  pointer-events: none;
-}
-
-.photo-placeholder::before {
-  width: 68%;
-  height: 78%;
-  border: 1px solid rgba(110, 94, 94, 0.28);
-  transform: rotate(-8deg);
-}
-
-.photo-placeholder::after {
-  width: 48%;
-  height: 58%;
-  background: rgba(250, 248, 246, 0.28);
-  transform: rotate(8deg);
-}
-
-.photo-tile--one .photo-placeholder {
-  min-height: 600px;
-}
-
-.photo-tile--two .photo-placeholder {
-  min-height: 330px;
-}
-
-.photo-tile--three .photo-placeholder,
-.photo-tile--four .photo-placeholder {
-  min-height: 265px;
-}
-
-.photo-tile--five .photo-placeholder {
-  min-height: 380px;
-}
-
-.photo-tile--six .photo-placeholder {
-  min-height: 330px;
-}
-
-.photo-tile--seven .photo-placeholder {
-  min-height: 340px;
-}
-
-.photo-tile--eight .photo-placeholder {
-  min-height: 300px;
-}
-
-.photo-tile--nine .photo-placeholder {
-  min-height: 365px;
-}
-
-.placeholder--one {
-  background: #D3AFAF;
-}
-
-.placeholder--one::before {
-  width: 60%;
-  height: 83%;
-  border-radius: 48% 48% 0 0;
-  transform: rotate(5deg);
-}
-
-.placeholder--one::after {
-  width: 35%;
-  height: 52%;
-  border-radius: 50%;
-  background: rgba(110, 94, 94, 0.12);
-}
-
-.placeholder--two {
-  background: #E8D6CA;
-}
-
-.placeholder--two::before {
-  width: 75%;
-  height: 55%;
-  transform: rotate(4deg);
-}
-
-.placeholder--two::after {
-  width: 55%;
-  height: 38%;
-  background: rgba(182, 129, 133, 0.22);
-  transform: rotate(-4deg);
-}
-
-.placeholder--three {
-  color: var(--white);
-  background: #AD9895;
-}
-
-.placeholder--three::before,
-.placeholder--three::after {
-  border-radius: 50%;
-  border-color: rgba(250, 248, 246, 0.45);
-  background: transparent;
-}
-
-.placeholder--four {
-  background: #ECE7E3;
-}
-
-.placeholder--four::before {
-  width: 65%;
-  height: 65%;
-  border-radius: 50%;
-}
-
-.placeholder--four::after {
-  width: 42%;
-  height: 42%;
-  border: 1px solid rgba(182, 129, 133, 0.5);
-  border-radius: 50%;
-  background: transparent;
-}
-
-.placeholder--five {
-  background: #B68185;
-  color: var(--white);
-}
-
-.placeholder--five::before {
-  transform: rotate(12deg);
-  border-color: rgba(250, 248, 246, 0.5);
-}
-
-.placeholder--five::after {
-  background: rgba(236, 231, 227, 0.15);
-  transform: rotate(-12deg);
-}
-
-.placeholder--six {
-  background: #E8D6CA;
-}
-
-.placeholder--six::before {
-  width: 80%;
-  height: 65%;
-  transform: rotate(-3deg);
-}
-
-.placeholder--six::after {
-  width: 65%;
-  height: 45%;
-  background: rgba(182, 129, 133, 0.18);
-  transform: rotate(3deg);
-}
-
-.placeholder--seven {
-  background: #AD9895;
-  color: var(--white);
-}
-
-.placeholder--seven::before {
-  width: 62%;
-  height: 75%;
-  border-color: rgba(250, 248, 246, 0.45);
-  border-radius: 50% 50% 0 0;
-}
-
-.placeholder--seven::after {
-  width: 35%;
-  height: 48%;
-  border: 1px solid rgba(250, 248, 246, 0.35);
-  border-radius: 50%;
-  background: transparent;
-}
-
+/* Restrained placeholder styling until the real photographs are added. */
+.placeholder--one,
 .placeholder--eight {
   background: #D3AFAF;
 }
 
-.placeholder--eight::before {
-  width: 75%;
-  height: 70%;
-  transform: rotate(6deg);
+.placeholder--two,
+.placeholder--six {
+  background: #E8D6CA;
 }
 
-.placeholder--eight::after {
-  width: 55%;
-  height: 50%;
-  background: rgba(250, 248, 246, 0.25);
-  transform: rotate(-6deg);
+.placeholder--three,
+.placeholder--seven {
+  color: var(--white);
+  background: #AD9895;
 }
 
+.placeholder--four,
 .placeholder--nine {
   background: #ECE7E3;
 }
 
-.placeholder--nine::before {
-  width: 65%;
-  height: 78%;
-  border-radius: 50%;
-}
-
-.placeholder--nine::after {
-  width: 45%;
-  height: 55%;
-  border: 1px solid rgba(182, 129, 133, 0.5);
-  border-radius: 50%;
-  background: transparent;
+.placeholder--five {
+  color: var(--white);
+  background: #B68185;
 }
 
 .placeholder-number,
@@ -2804,8 +2574,8 @@ body.modal-open {
 }
 
 .placeholder-number {
-  top: 18px;
-  left: 20px;
+  top: 15px;
+  left: 16px;
   font-size: 0.58rem;
   font-weight: 500;
   letter-spacing: 1px;
@@ -2815,38 +2585,38 @@ body.modal-open {
   font-family: var(--heading-font);
   font-size: clamp(1.7rem, 3vw, 2.7rem);
   font-weight: 500;
-  line-height: 0.85;
+  line-height: 0.9;
   text-align: center;
 }
 
 .placeholder-ratio {
-  right: 18px;
-  bottom: 17px;
-  font-size: 0.45rem;
+  right: 15px;
+  bottom: 14px;
+  font-size: 0.43rem;
   font-weight: 500;
-  letter-spacing: 1.4px;
+  letter-spacing: 1.3px;
 }
 
 .photo-tile figcaption {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding-top: 12px;
+  gap: 10px;
+  padding-top: 11px;
   color: var(--taupe);
   font-size: 0.46rem;
   font-weight: 500;
-  letter-spacing: 1.1px;
+  letter-spacing: 1.05px;
 }
 
 .photo-gallery-note {
-  margin-top: 65px;
+  margin-top: 55px;
   color: var(--taupe);
   font-family: var(--heading-font);
   font-size: 1.5rem;
   font-style: italic;
   text-align: center;
 }
-
 
 /* RESPONSIVE: PHOTOGRAPHY */
 
@@ -2856,35 +2626,7 @@ body.modal-open {
   }
 
   .photo-collage {
-    grid-auto-rows: 34px;
-    gap: 25px 17px;
-  }
-
-  .photo-tile--one .photo-placeholder {
-    min-height: 500px;
-  }
-
-  .photo-tile--two .photo-placeholder {
-    min-height: 285px;
-  }
-
-  .photo-tile--three .photo-placeholder,
-  .photo-tile--four .photo-placeholder {
-    min-height: 220px;
-  }
-
-  .photo-tile--five .photo-placeholder,
-  .photo-tile--six .photo-placeholder {
-    min-height: 300px;
-  }
-
-  .photo-tile--seven .photo-placeholder,
-  .photo-tile--nine .photo-placeholder {
-    min-height: 290px;
-  }
-
-  .photo-tile--eight .photo-placeholder {
-    min-height: 260px;
+    gap: 15px;
   }
 }
 
@@ -2920,7 +2662,7 @@ body.modal-open {
     align-items: flex-start;
     flex-direction: column;
     gap: 12px;
-    margin-bottom: 32px;
+    margin-bottom: 28px;
   }
 
   .photo-gallery-heading > p {
@@ -2928,101 +2670,20 @@ body.modal-open {
   }
 
   .photo-collage {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    grid-auto-rows: 30px;
-    gap: 24px 12px;
-  }
-
-  .photo-tile--one {
-    grid-column: 1 / 4;
-    grid-row: span 8;
-  }
-
-  .photo-tile--two {
-    grid-column: 4 / 7;
-    grid-row: span 5;
-    margin-top: 35px;
-  }
-
-  .photo-tile--three {
-    grid-column: 1 / 4;
-    grid-row: span 5;
-  }
-
-  .photo-tile--four {
-    grid-column: 4 / 7;
-    grid-row: span 4;
-    margin-top: 25px;
-  }
-
-  .photo-tile--five {
-    grid-column: 1 / 4;
-    grid-row: span 6;
-    margin-top: 0;
-  }
-
-  .photo-tile--six {
-    grid-column: 4 / 7;
-    grid-row: span 5;
-    margin-top: 40px;
-  }
-
-  .photo-tile--seven {
-    grid-column: 1 / 3;
-    grid-row: span 5;
-    margin-top: 0;
-  }
-
-  .photo-tile--eight {
-    grid-column: 3 / 7;
-    grid-row: span 5;
-  }
-
-  .photo-tile--nine {
-    grid-column: 2 / 6;
-    grid-row: span 6;
-    margin-top: 0;
-  }
-
-  .photo-tile--one .photo-placeholder {
-    min-height: 390px;
-  }
-
-  .photo-tile--two .photo-placeholder,
-  .photo-tile--three .photo-placeholder {
-    min-height: 260px;
-  }
-
-  .photo-tile--four .photo-placeholder {
-    min-height: 205px;
-  }
-
-  .photo-tile--five .photo-placeholder,
-  .photo-tile--six .photo-placeholder {
-    min-height: 280px;
-  }
-
-  .photo-tile--seven .photo-placeholder {
-    min-height: 230px;
-  }
-
-  .photo-tile--eight .photo-placeholder {
-    min-height: 230px;
-  }
-
-  .photo-tile--nine .photo-placeholder {
-    min-height: 300px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 12px;
   }
 
   .photo-tile figcaption {
+    align-items: flex-start;
     flex-direction: column;
     gap: 3px;
     font-size: 0.4rem;
   }
 
   .placeholder-number {
-    top: 12px;
-    left: 12px;
+    top: 11px;
+    left: 11px;
     font-size: 0.48rem;
   }
 
@@ -3037,7 +2698,7 @@ body.modal-open {
   }
 
   .photo-gallery-note {
-    margin-top: 45px;
+    margin-top: 40px;
     font-size: 1.3rem;
   }
 }
@@ -3057,35 +2718,12 @@ body.modal-open {
   }
 
   .photo-collage {
-    grid-auto-rows: 24px;
-    gap: 20px 9px;
+    gap: 14px 9px;
   }
 
-  .photo-tile--one .photo-placeholder {
-    min-height: 320px;
-  }
-
-  .photo-tile--two .photo-placeholder,
-  .photo-tile--three .photo-placeholder {
-    min-height: 215px;
-  }
-
-  .photo-tile--four .photo-placeholder {
-    min-height: 175px;
-  }
-
-  .photo-tile--five .photo-placeholder,
-  .photo-tile--six .photo-placeholder {
-    min-height: 230px;
-  }
-
-  .photo-tile--seven .photo-placeholder,
-  .photo-tile--eight .photo-placeholder {
-    min-height: 190px;
-  }
-
-  .photo-tile--nine .photo-placeholder {
-    min-height: 245px;
+  .photo-tile figcaption {
+    font-size: 0.36rem;
+    letter-spacing: 0.75px;
   }
 }
 
