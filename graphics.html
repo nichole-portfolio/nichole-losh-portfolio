@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphic Design | Good Measure Media</title>
+  <meta name="description" content="A curated collection of graphic design, visual concepts, and creative direction by Good Measure Media.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="graphics-page">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Good Measure Media home">
+        <span class="brand-mark">gm.</span>
+        <span class="brand-name">GOOD MEASURE <span>MEDIA</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="photography.html">Photography</a></li>
+        <li><a href="graphics.html" aria-current="page">Graphic Design</a></li>
+        <li><a href="social-media.html">Social Media</a></li>
+        <li><a href="index.html#services">What I Do</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="nav-contact" href="index.html#contact">Let's Talk <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="photography-hero graphics-hero">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow-line"></span> The work / Graphic design</p>
+        <div class="photography-heading">
+          <h1>Ideas into<br><em>form.</em></h1>
+          <div class="photography-intro">
+            <span class="photography-index">A VISUAL COLLECTION / 002</span>
+            <p>A collection of visual concepts, thoughtful layouts, and design work shaped by clarity, curiosity, and a love for the details.</p>
+          </div>
+        </div>
+        <div class="photography-meta">
+          <span>GRAPHIC DESIGN & CREATIVE DIRECTION</span>
+          <span class="photography-meta-line"></span>
+          <span>GOOD MEASURE MEDIA</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="graphics-gallery" aria-label="Graphic design portfolio">
+      <div class="container">
+        <div class="photo-gallery-heading">
+          <div>
+            <p class="eyebrow">A collection of creative work</p>
+            <h2>Selected <em>designs.</em></h2>
+          </div>
+          <p>Thoughtful visuals.<br>Purposeful design.</p>
+        </div>
+
+        <div class="graphics-grid">
+          <figure class="graphics-tile">
+            <img src="images/graphic%20adro.png" alt="Graphic design project">
+            <figcaption><span>01 / ADRO</span><span>GRAPHIC DESIGN</span></figcaption>
+          </figure>
+          <figure class="graphics-tile">
+            <img src="images/graphic%20499.png" alt="Graphic design project">
+            <figcaption><span>02 / CREATIVE CONCEPT</span><span>GRAPHIC DESIGN</span></figcaption>
+          </figure>
+          <figure class="graphics-tile graphics-placeholder">
+            <div><span>03</span><strong>DESIGN<br>TO COME</strong></div>
+            <figcaption><span>03 / UPCOMING WORK</span><span>DESIGN</span></figcaption>
+          </figure>
+          <figure class="graphics-tile graphics-placeholder">
+            <div><span>04</span><strong>DESIGN<br>TO COME</strong></div>
+            <figcaption><span>04 / UPCOMING WORK</span><span>DESIGN</span></figcaption>
+          </figure>
+          <figure class="graphics-tile graphics-placeholder">
+            <div><span>05</span><strong>DESIGN<br>TO COME</strong></div>
+            <figcaption><span>05 / UPCOMING WORK</span><span>DESIGN</span></figcaption>
+          </figure>
+          <figure class="graphics-tile graphics-placeholder">
+            <div><span>06</span><strong>DESIGN<br>TO COME</strong></div>
+            <figcaption><span>06 / UPCOMING WORK</span><span>DESIGN</span></figcaption>
+          </figure>
+        </div>
+        <p class="photo-gallery-note">A growing collection — more ideas taking shape.</p>
+      </div>
+    </section>
+
+    <section class="portfolio-cta">
+      <div class="container">
+        <p class="eyebrow">Have an idea in mind?</p>
+        <h2>Let's make something <em>meaningful.</em></h2>
+        <a href="index.html#contact" class="button button-dark">Start a conversation <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="index.html">
+        <span class="brand-mark">gm.</span>
+        <span class="brand-name">GOOD MEASURE <span>MEDIA</span></span>
+      </a>
+      <p>Thoughtfully created by Nichole.</p>
+      <a href="#" class="back-to-top">Back to top ↑</a>
+      <span class="footer-copyright">© <span id="current-year">2026</span> Good Measure Media</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      navLinks.classList.toggle("is-open");
+    });
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
