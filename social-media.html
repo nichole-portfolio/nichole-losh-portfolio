@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Social Media Portfolio | Good Measure Media</title>
+  <meta
+    name="description"
+    content="Explore social media content, campaigns, and creative projects by Good Measure Media."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="portfolio-page">
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Good Measure Media home">
+        <span class="brand-mark">gm.</span>
+        <span class="brand-name">GOOD MEASURE <span>MEDIA</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#services">What I Do</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="nav-contact" href="index.html#contact">Let's Talk <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- PAGE INTRO -->
+    <section class="portfolio-hero">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow-line"></span> The work / Social media</p>
+
+        <h1>Stories worth <em>scrolling for.</em></h1>
+
+        <div class="portfolio-intro-bottom">
+          <p>
+            A collection of social content, creative campaigns, and
+            digital storytelling. Each project brings together thoughtful
+            visuals, intentional messaging, and a little strategy.
+          </p>
+
+          <span class="portfolio-count">SOCIAL MEDIA PORTFOLIO / 001</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CLIENT FILTERS + GALLERY -->
+    <section class="portfolio-gallery-section">
+      <div class="container">
+
+        <div class="gallery-toolbar">
+          <div>
+            <p class="eyebrow">Browse by client</p>
+            <h2>Selected <em>work.</em></h2>
+          </div>
+
+          <p class="gallery-instruction">Select a project to learn more ↗</p>
+        </div>
+
+
+        <!-- FILTER TABS -->
+        <div class="client-tabs" role="group" aria-label="Filter projects by client">
+          <button class="client-tab active" type="button" data-filter="all" aria-pressed="true">
+            All work
+          </button>
+
+          <button class="client-tab" type="button" data-filter="clean-slate" aria-pressed="false">
+            Clean Slate
+          </button>
+
+          <button class="client-tab" type="button" data-filter="orchid-sunset" aria-pressed="false">
+            Orchid and Sunset
+          </button>
+
+          <button class="client-tab" type="button" data-filter="smre" aria-pressed="false">
+            SMRE
+          </button>
+
+          <button class="client-tab" type="button" data-filter="lgm" aria-pressed="false">
+            LGM
+          </button>
+        </div>
+
+
+        <!-- PROJECT GRID -->
+        <div class="portfolio-grid" id="portfolio-grid">
+
+          <!-- CLEAN SLATE PROJECT 1 -->
+          <button
+            class="portfolio-card"
+            type="button"
+            data-client="clean-slate"
+            data-title="Project title goes here"
+            data-type="Content creation"
+            data-description="Add a short description of this project, the goal behind the content, and what made the creative direction intentional."
+            data-role="Add your responsibilities, such as concept development, photography, video editing, copywriting, or publishing."
+            data-results="Add relevant performance metrics or campaign outcomes here. Leave this blank if there are no results to share."
+            data-link=""
+          >
+            <div class="project-art art-clean-slate">
+              <span class="project-art-label">CLEAN SLATE / 01</span>
+              <span class="project-art-title">A fresh<br><em>perspective.</em></span>
+              <span class="project-art-type">CONTENT CREATION</span>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <span class="project-client">Clean Slate</span>
+                <h3>Project title goes here</h3>
+                <p>Content creation</p>
+              </div>
+              <span class="project-open">↗</span>
+            </div>
+          </button>
+
+
+          <!-- CLEAN SLATE PROJECT 2 -->
+          <button
+            class="portfolio-card"
+            type="button"
+            data-client="clean-slate"
+            data-title="Second project title"
+            data-type="Social media campaign"
+            data-description="Describe the campaign, its objective, and the audience it was created to reach."
+            data-role="Add your specific contributions to this campaign."
+            data-results="Add campaign results or relevant KPIs here."
+            data-link=""
+          >
+            <div class="project-art art-clean-slate-alt">
+              <span class="project-art-label">CLEAN SLATE / 02</span>
+              <span class="project-art-title">The art of<br><em>everyday.</em></span>
+              <span class="project-art-type">CAMPAIGN CREATIVE</span>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <span class="project-client">Clean Slate</span>
+                <h3>Second project title</h3>
+                <p>Social media campaign</p>
+              </div>
+              <span class="project-open">↗</span>
+            </div>
+          </button>
+
+
+          <!-- ORCHID AND SUNSET PROJECT 1 -->
+          <button
+            class="portfolio-card"
+            type="button"
+            data-client="orchid-sunset"
+            data-title="Creator content project"
+            data-type="Content creation"
+            data-description="Describe the concept, content format, and purpose of this creator project."
+            data-role="Add your contributions, such as filming, editing, photography, styling, or publishing."
+            data-results="Add views, engagement, follower growth, or other relevant results."
+            data-link=""
+          >
+            <div class="project-art art-orchid">
+              <span class="project-art-label">ORCHID AND SUNSET / 01</span>
+              <span class="project-art-title">Collected<br><em>moments.</em></span>
+              <span class="project-art-type">CREATOR CONTENT</span>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <span class="project-client">Orchid and Sunset</span>
+                <h3>Creator content project</h3>
+                <p>Content creation</p>
+              </div>
+              <span class="project-open">↗</span>
+            </div>
+          </button>
+
+
+          <!-- ORCHID AND SUNSET PROJECT 2 -->
+          <button
+            class="portfolio-card"
+            type="button"
+            data-client="orchid-sunset"
+            data-title="Community growth project"
+            data-type="Social media strategy"
+            data-description="Describe the content strategy or community-building initiative."
+            data-role="Add your responsibilities and the creative or strategic decisions you made."
+            data-results="Add audience growth, reach, engagement, or other results."
+            data-link=""
+          >
+            <div class="project-art art-orchid-alt">
+              <span class="project-art-label">ORCHID AND SUNSET / 02</span>
+              <span class="project-art-title">Made to<br><em>connect.</em></span>
+              <span class="project-art-type">COMMUNITY & STRATEGY</span>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <span class="project-client">Orchid and Sunset</span>
+                <h3>Community growth project</h3>
+                <p>Social media strategy</p>
+              </div>
+              <span class="project-open">↗</span>
+            </div>
+          </button>
+
+
+          <!-- SMRE PROJECT 1 -->
+          <button
+            class="portfolio-card"
+            type="button"
+            data-client="smre"
+            data-title="Brand content project"
+            data-type="Branded content"
+            data-description="Describe the brand or content objective and the intended audience."
+            data-role="Add your creative, production, and marketing responsibilities."
+            data-results="Add any relevant content performance or campaign results."
+            data-link=""
+          >
+            <div class="project-art art-smre">
+              <span class="project-art-label">SMRE / 01</span>
+              <span class="project-art-title">A place<br><em>to belong.</em></span>
+              <span class="project-art-type">BRANDED CONTENT</span>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <span class="project-client">SMRE</span>
+                <h3>Brand content project</h3>
+                <p>Branded content</p>
+              </div>
+              <span class="project-open">↗</span>
+            </div>
+          </button>
+
+
+          <!-- SMRE PROJECT 2 -->
+          <button
+            class="portfolio-card"
+            type="button"
+            data-client="smre"
+            data-title="Second brand project"
+            data-type="Social media content"
+            data-description="Add the story behind this project and what you wanted the content to accomplish."
+            data-role="Add your responsibilities and deliverables."
+            data-results="Add relevant results if available."
+            data-link=""
+          >
+            <div class="project-art art-smre-alt">
+              <span class="project-art-label">SMRE / 02</span>
+              <span class="project-art-title">Details<br><em>matter.</em></span>
+              <span class="project-art-type">SOCIAL CONTENT</span>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <span class="project-client">SMRE</span>
+                <h3>Second brand project</h3>
+                <p>Social media content</p>
+              </div>
+              <span class="project-open">↗</span>
+            </div>
+          </button>
+
+
+          <!-- LGM PROJECT 1 -->
+          <button
+            class="portfolio-card"
+            type="button"
+            data-client="lgm"
+            data-title="Marketing project"
+            data-type="Marketing & content"
+            data-description="Describe the project, its purpose, and the audience or business objective."
+            data-role="Add your specific role and contributions."
+            data-results="Add measurable outcomes or relevant performance indicators."
+            data-link=""
+          >
+            <div class="project-art art-lgm">
+              <span class="project-art-label">LGM / 01</span>
+              <span class="project-art-title">Built with<br><em>intention.</em></span>
+              <span class="project-art-type">MARKETING & CONTENT</span>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <span class="project-client">LGM</span>
+                <h3>Marketing project</h3>
+                <p>Marketing & content</p>
+              </div>
+              <span class="project-open">↗</span>
+            </div>
+          </button>
+
+
+          <!-- LGM PROJECT 2 -->
+          <button
+            class="portfolio-card"
+            type="button"
+            data-client="lgm"
+            data-title="Second marketing project"
+            data-type="Creative project"
+            data-description="Add a description of the project and its creative objective."
+            data-role="Add your responsibilities and deliverables."
+            data-results="Add any relevant results, or remove this section if it does not apply."
+            data-link=""
+          >
+            <div class="project-art art-lgm-alt">
+              <span class="project-art-label">LGM / 02</span>
+              <span class="project-art-title">The bigger<br><em>picture.</em></span>
+              <span class="project-art-type">CREATIVE PROJECT</span>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <span class="project-client">LGM</span>
+                <h3>Second marketing project</h3>
+                <p>Creative project</p>
+              </div>
+              <span class="project-open">↗</span>
+            </div>
+          </button>
+
+        </div>
+
+        <p class="gallery-empty" id="gallery-empty" hidden>
+          No projects have been added to this collection yet.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- BOTTOM CTA -->
+    <section class="portfolio-cta">
+      <div class="container">
+        <p class="eyebrow">Like what you see?</p>
+        <h2>Let's create something <em>together.</em></h2>
+        <a href="index.html#contact" class="button button-dark">
+          Start a conversation <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div
+    class="project-modal"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-backdrop" data-close-modal></div>
+
+    <div class="modal-panel">
+      <button
+        class="modal-close"
+        type="button"
+        aria-label="Close project details"
+        data-close-modal
+      >
+        ×
+      </button>
+
+      <p class="eyebrow" id="modal-client">CLIENT NAME</p>
+      <h2 id="modal-title">Project title</h2>
+      <p class="modal-type" id="modal-type">Project category</p>
+
+      <div class="modal-divider"></div>
+
+      <div class="modal-detail">
+        <h3>About the project</h3>
+        <p id="modal-description"></p>
+      </div>
+
+      <div class="modal-detail">
+        <h3>My role</h3>
+        <p id="modal-role"></p>
+      </div>
+
+      <div class="modal-detail" id="modal-results-section">
+        <h3>Results & impact</h3>
+        <p id="modal-results"></p>
+      </div>
+
+      <a
+        class="button button-dark modal-link"
+        id="modal-link"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        hidden
+      >
+        View original content <span>↗</span>
+      </a>
+    </div>
+  </div>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="index.html">
+        <span class="brand-mark">gm.</span>
+        <span class="brand-name">GOOD MEASURE <span>MEDIA</span></span>
+      </a>
+
+      <p>Thoughtfully created by Nichole.</p>
+
+      <a href="#" class="back-to-top">Back to top ↑</a>
+
+      <span class="footer-copyright">
+        © <span id="current-year">2026</span> Good Measure Media
+      </span>
+    </div>
+  </footer>
+
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+
+      menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      navLinks.classList.toggle("is-open");
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+
+    // Client filtering
+    const filterButtons = document.querySelectorAll(".client-tab");
+    const projectCards = document.querySelectorAll(".portfolio-card");
+    const emptyMessage = document.getElementById("gallery-empty");
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const filter = button.dataset.filter;
+        let visibleCount = 0;
+
+        filterButtons.forEach((tab) => {
+          const isActive = tab === button;
+          tab.classList.toggle("active", isActive);
+          tab.setAttribute("aria-pressed", String(isActive));
+        });
+
+        projectCards.forEach((card) => {
+          const matches = filter === "all" || card.dataset.client === filter;
+
+          card.hidden = !matches;
+
+          if (matches) visibleCount++;
+        });
+
+        emptyMessage.hidden = visibleCount > 0;
+      });
+    });
+
+
+    // Project detail modal
+    const modal = document.getElementById("project-modal");
+    const modalPanel = modal.querySelector(".modal-panel");
+    const modalClient = document.getElementById("modal-client");
+    const modalTitle = document.getElementById("modal-title");
+    const modalType = document.getElementById("modal-type");
+    const modalDescription = document.getElementById("modal-description");
+    const modalRole = document.getElementById("modal-role");
+    const modalResults = document.getElementById("modal-results");
+    const modalResultsSection = document.getElementById("modal-results-section");
+    const modalLink = document.getElementById("modal-link");
+
+    let lastFocusedElement = null;
+
+    projectCards.forEach((card) => {
+      card.addEventListener("click", () => {
+        lastFocusedElement = card;
+
+        modalClient.textContent = card.querySelector(".project-client").textContent;
+        modalTitle.textContent = card.dataset.title;
+        modalType.textContent = card.dataset.type;
+        modalDescription.textContent = card.dataset.description;
+        modalRole.textContent = card.dataset.role;
+
+        const results = card.dataset.results.trim();
+        modalResults.textContent = results;
+        modalResultsSection.hidden = !results;
+
+        const originalLink = card.dataset.link.trim();
+
+        if (originalLink) {
+          modalLink.href = originalLink;
+          modalLink.hidden = false;
+        } else {
+          modalLink.hidden = true;
+          modalLink.removeAttribute("href");
+        }
+
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+        modalPanel.scrollTop = 0;
+        modal.querySelector(".modal-close").focus();
+      });
+    });
+
+
+    // Close modal
+    function closeModal() {
+      modal.classList.remove("is-open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+
+      if (lastFocusedElement) {
+        lastFocusedElement.focus();
+      }
+    }
+
+    modal.querySelectorAll("[data-close-modal]").forEach((element) => {
+      element.addEventListener("click", closeModal);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && modal.classList.contains("is-open")) {
+        closeModal();
+      }
+    });
+
+
+    // Automatic copyright year
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
