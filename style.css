@@ -2824,3 +2824,30 @@ body.modal-open {
     letter-spacing: 0.8px;
   }
 }
+
+
+
+/* PHOTOGRAPHY IMAGE TILES */
+.photo-tile > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+  transition: filter 0.35s ease;
+}
+.photo-tile:hover > img {
+  filter: brightness(0.97);
+}
+
+/* CATALOG PRESENTATION */
+.catalog-gallery {
+  padding-top: 30px;
+  border-top: 1px solid rgba(110, 94, 94, 0.12);
+}
+.catalog-grid .graphics-tile img {
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  background: var(--ivory);
+  padding: 10px;
+}
