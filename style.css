@@ -2851,3 +2851,204 @@ body.modal-open {
   background: var(--ivory);
   padding: 10px;
 }
+
+
+/* GRAPHIC DESIGN — FULL ARTWORK COLLAGE */
+.graphics-grid {
+  display: block;
+  columns: 3;
+  column-gap: 18px;
+}
+.graphics-tile {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 18px;
+  break-inside: avoid;
+  vertical-align: top;
+}
+.graphic-open {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: var(--ivory);
+  cursor: zoom-in;
+  text-align: left;
+}
+.graphic-open img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  transition: filter 0.3s ease;
+}
+.graphic-open:hover img,
+.graphic-open:focus-visible img {
+  filter: brightness(0.88);
+}
+.graphic-view-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  color: var(--white);
+  background: rgba(64, 55, 53, 0.86);
+  font-size: 0.58rem;
+  letter-spacing: 0.8px;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.graphic-open:hover .graphic-view-hint,
+.graphic-open:focus-visible .graphic-view-hint {
+  opacity: 1;
+  transform: translateY(0);
+}
+.graphic-modal-open {
+  overflow: hidden;
+}
+.graphic-modal {
+  position: fixed;
+  z-index: 2500;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+.graphic-modal.is-open {
+  visibility: visible;
+  opacity: 1;
+}
+.graphic-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgba(49, 40, 39, 0.72);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+}
+.graphic-modal-panel {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(250px, 0.85fr);
+  gap: 34px;
+  width: min(940px, 100%);
+  max-height: 88vh;
+  padding: 34px;
+  overflow: auto;
+  background: var(--white);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.2);
+  transform: translateY(14px);
+  transition: transform 0.3s ease;
+}
+.graphic-modal.is-open .graphic-modal-panel {
+  transform: translateY(0);
+}
+.graphic-modal-close {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--taupe);
+  border-radius: 50%;
+  color: var(--deep-taupe);
+  background: var(--white);
+  font-size: 1.45rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.graphic-modal-preview {
+  display: flex;
+  min-height: 300px;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: var(--ivory);
+}
+.graphic-modal-preview img {
+  width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+}
+.graphic-modal-copy {
+  align-self: center;
+  padding: 25px 12px 25px 0;
+}
+.graphic-modal-copy h2 {
+  margin-top: 15px;
+  color: var(--deep-taupe);
+  font-size: clamp(2.5rem, 4vw, 3.7rem);
+  line-height: 0.98;
+  text-transform: capitalize;
+}
+.graphic-modal-rule {
+  height: 1px;
+  margin: 28px 0;
+  background: rgba(110, 94, 94, 0.2);
+}
+.graphic-modal-detail + .graphic-modal-detail {
+  margin-top: 25px;
+}
+.graphic-modal-detail > span {
+  color: var(--rose);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+.graphic-modal-detail p {
+  margin-top: 9px;
+  color: var(--deep-taupe);
+  font-size: 0.75rem;
+  font-weight: 300;
+  line-height: 2;
+}
+@media (max-width: 900px) {
+  .graphics-grid {
+    columns: 2;
+  }
+}
+@media (max-width: 650px) {
+  .graphics-grid {
+    columns: 2;
+    column-gap: 12px;
+  }
+  .graphics-tile {
+    margin-bottom: 12px;
+  }
+  .graphic-modal {
+    padding: 12px;
+  }
+  .graphic-modal-panel {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    max-height: 94vh;
+    padding: 18px;
+  }
+  .graphic-modal-preview {
+    min-height: 180px;
+    max-height: 52vh;
+    padding: 10px;
+  }
+  .graphic-modal-preview img {
+    max-height: 48vh;
+  }
+  .graphic-modal-copy {
+    padding: 12px 5px 8px;
+  }
+  .graphic-modal-copy h2 {
+    font-size: 2.6rem;
+  }
+}
