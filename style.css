@@ -3291,7 +3291,7 @@ body.modal-open {
 /* SOCIAL MEDIA FEED — consistent 4:3 thumbnail crops */
 .social-project-art {
   display: block;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 4;
   background: var(--sand);
   transform: translateY(0);
 }
@@ -3338,6 +3338,6 @@ body.modal-open {
 }
 @media (max-width: 760px) {
   .social-project-art {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 3 / 4;
   }
 }
