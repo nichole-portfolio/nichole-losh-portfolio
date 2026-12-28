@@ -3253,3 +3253,36 @@ body.modal-open {
     font-size: 2.6rem;
   }
 }
+
+
+/* HOMEPAGE — REAL PORTFOLIO PHOTOGRAPHY */
+.hero-art-frame { isolation: isolate; }
+.hero-art-frame > .hero-photo { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-art-frame > .hero-photo-wash { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(35,28,27,.10), rgba(35,28,27,.02) 45%, rgba(35,28,27,.22)); }
+.hero-art-top, .hero-art-bottom { z-index: 2; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+.hero-art-frame::before, .hero-art-frame::after { z-index: 1; border-color: rgba(255,255,255,.45); }
+.hero-stamp { z-index: 3; }
+.work-visual { isolation: isolate; background: var(--sand); }
+.work-visual > img { position: absolute; inset: 0; z-index: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.work-visual::before, .work-visual::after { display: none; }
+.work-visual > :not(img):not(.visual-index):not(.visual-caption) { display: none !important; }
+.work-visual .visual-index, .work-visual .visual-caption { z-index: 2; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+.work-visual .visual-index { padding: 7px 10px; background: rgba(64,55,53,.35); }
+.work-visual .visual-caption { padding: 7px 10px; background: rgba(64,55,53,.35); }
+.social-feature-grid { transform: none; }
+.feature-tile { isolation: isolate; min-height: 210px; }
+.feature-tile > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+.feature-tile::after { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(40,32,31,.10), rgba(40,32,31,.58)); content: ""; }
+.feature-tile:hover > img { transform: scale(1.04); }
+.feature-tile span, .feature-tile strong { position: relative; z-index: 1; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.45); }
+.about-image-inner { isolation: isolate; background: var(--sand); }
+.about-image-inner::before, .about-image-inner::after { z-index: 1; border-color: rgba(255,255,255,.55); pointer-events: none; }
+.founder-photo-main { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; }
+.founder-photo-secondary { position: absolute; right: 18px; top: 18px; z-index: 2; width: 34%; max-height: 48%; aspect-ratio: 3 / 4; object-fit: cover; border: 7px solid var(--white); box-shadow: 0 8px 25px rgba(0,0,0,.16); }
+.about-monogram { display: none; }
+.about-image-caption { z-index: 3; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.55); }
+@media (max-width: 760px) {
+  .hero-art-frame { min-height: 390px; }
+  .feature-tile { min-height: 155px; }
+  .founder-photo-secondary { right: 12px; top: 12px; width: 38%; border-width: 5px; }
+}
