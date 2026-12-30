@@ -161,6 +161,7 @@
 
       <div class="social-modal-preview">
         <img id="modal-image" src="" alt="">
+        <span class="social-modal-fallback" id="modal-image-fallback" hidden>Good Measure Media</span>
       </div>
       <div class="social-modal-copy">
       <p class="eyebrow" id="modal-client">CLIENT NAME</p>
@@ -245,6 +246,7 @@
     const modal = document.getElementById("project-modal");
     const modalPanel = modal.querySelector(".modal-panel");
     const modalImage = document.getElementById("modal-image");
+    const modalImageFallback = document.getElementById("modal-image-fallback");
     const modalClient = document.getElementById("modal-client");
     const modalTitle = document.getElementById("modal-title");
     const modalType = document.getElementById("modal-type");
@@ -268,6 +270,8 @@
       lastFocusedElement = card;
       modalImage.src = card.dataset.image;
       modalImage.alt = card.dataset.title + " portfolio thumbnail";
+      modalImage.hidden = !card.dataset.image;
+      modalImageFallback.hidden = Boolean(card.dataset.image);
       modalClient.textContent = card.dataset.clientName;
       modalTitle.textContent = card.dataset.title;
       modalType.textContent = card.dataset.type;
