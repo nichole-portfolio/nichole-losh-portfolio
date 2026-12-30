@@ -3429,3 +3429,67 @@ body.modal-open {
     aspect-ratio: 3 / 4;
   }
 }
+
+
+/* CATALOG VIEWER — one cover tile, full scrollable catalog inside modal */
+.catalog-grid .catalog-open img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  padding: 10px;
+  background: var(--ivory);
+}
+.graphic-modal.is-catalog-modal .graphic-modal-panel {
+  grid-template-columns: minmax(0, 1.15fr) minmax(250px, 0.85fr);
+  overflow: hidden;
+}
+.graphic-modal.is-catalog-modal .graphic-modal-preview {
+  display: block;
+  min-height: 0;
+  max-height: 78vh;
+  padding: 12px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rose) var(--ivory);
+}
+.graphic-modal-pages {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.graphic-modal-pages[hidden] {
+  display: none;
+}
+.graphic-modal-pages img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  background: var(--white);
+}
+.graphic-modal.is-catalog-modal .graphic-modal-copy {
+  align-self: start;
+  max-height: 78vh;
+  padding-top: 35px;
+  overflow-y: auto;
+}
+@media (max-width: 650px) {
+  .graphic-modal.is-catalog-modal .graphic-modal-panel {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    overflow-y: auto;
+  }
+  .graphic-modal.is-catalog-modal .graphic-modal-preview {
+    max-height: 58vh;
+    padding: 8px;
+  }
+  .graphic-modal.is-catalog-modal .graphic-modal-copy {
+    max-height: none;
+    padding: 12px 5px 8px;
+    overflow: visible;
+  }
+}
