@@ -2127,6 +2127,85 @@ h2 em {
 }
 
 
+/* SOCIAL PROJECT DETAIL — PHOTO-STYLE MODAL */
+.project-modal .modal-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(250px, 0.85fr);
+  align-items: center;
+  gap: 34px;
+  width: min(940px, 100%);
+  padding: 34px;
+}
+.social-modal-preview {
+  display: flex;
+  min-height: 300px;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: var(--ivory);
+}
+.social-modal-preview img {
+  width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+}
+.social-modal-preview img[src=""] {
+  display: none;
+}
+.social-modal-copy {
+  align-self: center;
+  padding: 25px 12px 25px 0;
+}
+.social-modal-copy h2 {
+  margin-top: 15px;
+  color: var(--deep-taupe);
+  font-size: clamp(2.5rem, 4vw, 3.7rem);
+  line-height: 0.98;
+}
+.social-modal-copy .modal-divider {
+  margin-block: 28px;
+}
+.social-modal-copy .modal-detail + .modal-detail {
+  margin-top: 22px;
+}
+.social-modal-copy .modal-detail h3 {
+  font-size: 1.45rem;
+}
+.social-modal-copy .modal-detail p {
+  font-size: 0.75rem;
+}
+.social-project-art .project-open {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 2;
+  color: var(--white);
+  background: rgba(64, 55, 53, 0.55);
+  border-color: rgba(250, 248, 246, 0.7);
+}
+@media (max-width: 650px) {
+  .project-modal .modal-panel {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    max-height: 94vh;
+    padding: 18px;
+  }
+  .social-modal-preview {
+    min-height: 180px;
+    max-height: 48vh;
+    padding: 10px;
+  }
+  .social-modal-preview img {
+    max-height: 45vh;
+  }
+  .social-modal-copy {
+    padding: 12px 5px 8px;
+  }
+  .social-modal-copy h2 {
+    font-size: 2.6rem;
+  }
+}
+
 /* =========================================
    PROJECT DETAIL MODAL
 ========================================= */
