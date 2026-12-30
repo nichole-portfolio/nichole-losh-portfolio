@@ -159,6 +159,10 @@
         ×
       </button>
 
+      <div class="social-modal-preview">
+        <img id="modal-image" src="" alt="">
+      </div>
+      <div class="social-modal-copy">
       <p class="eyebrow" id="modal-client">CLIENT NAME</p>
       <h2 id="modal-title">Project title</h2>
       <p class="modal-type" id="modal-type">Project category</p>
@@ -195,6 +199,7 @@
       >
         View original content <span>↗</span>
       </a>
+      </div>
     </div>
   </div>
 
@@ -239,6 +244,7 @@
     const filterButtons = document.querySelectorAll(".client-tab");
     const modal = document.getElementById("project-modal");
     const modalPanel = modal.querySelector(".modal-panel");
+    const modalImage = document.getElementById("modal-image");
     const modalClient = document.getElementById("modal-client");
     const modalTitle = document.getElementById("modal-title");
     const modalType = document.getElementById("modal-type");
@@ -260,6 +266,8 @@
 
     function openProject(card) {
       lastFocusedElement = card;
+      modalImage.src = card.dataset.image;
+      modalImage.alt = card.dataset.title + " portfolio thumbnail";
       modalClient.textContent = card.dataset.clientName;
       modalTitle.textContent = card.dataset.title;
       modalType.textContent = card.dataset.type;
@@ -299,6 +307,9 @@
       card.dataset.results = project.results || "";
       card.dataset.tools = project.tools || "";
       card.dataset.link = project.link || "";
+      card.dataset.image = project.thumb && project.thumb !== "OS_1"
+        ? "social/" + project.thumb + ".png"
+        : "";
 
       const art = document.createElement("div");
       art.className = "project-art social-project-art";
@@ -320,22 +331,11 @@
       label.className = "project-art-label";
       label.textContent = project.brand + " / " + project.type;
       art.appendChild(label);
-      const info = document.createElement("div");
-      info.className = "portfolio-card-info";
-      const copy = document.createElement("div");
-      const client = document.createElement("span");
-      client.className = "project-client";
-      client.textContent = project.brand;
-      const title = document.createElement("h3");
-      title.textContent = project.title;
-      const type = document.createElement("p");
-      type.textContent = project.type;
-      copy.append(client, title, type);
       const arrow = document.createElement("span");
       arrow.className = "project-open";
       arrow.textContent = "↗";
-      info.append(copy, arrow);
-      card.append(art, info);
+      art.appendChild(arrow);
+      card.append(art);
       card.addEventListener("click", () => openProject(card));
       return card;
     }
@@ -376,6 +376,7 @@
     function closeModal() {
       modal.classList.remove("is-open");
       modal.setAttribute("aria-hidden", "true");
+      modalImage.src = "";
       document.body.classList.remove("modal-open");
       if (lastFocusedElement) lastFocusedElement.focus();
     }
